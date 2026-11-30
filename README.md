@@ -2,6 +2,8 @@
 
 A portfolio demo: a client account for a chain of beauty salons. Clients see their club status, bonus cards, bookings, treatment packages, visit history with ratings, and the referral program.
 
+[Open the browser demo ↗](https://born2feel.github.io/miniapp/) and sign in with the test number `+1 555 010-0001` to explore a sample account.
+
 One codebase runs in two environments:
 
 - **Telegram Mini App** — via the official `telegram-web-app.js`;
