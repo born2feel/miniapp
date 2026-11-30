@@ -16,7 +16,7 @@
     [loading]="requesting()"
     (click)="signIn()"
   >
-    Sign in with phone number
+    {{ demo ? 'Open sample account' : 'Sign in with phone number' }}
   </button>
 
   @if (declined()) {

@@ -4,7 +4,7 @@ import { MESSENGER_PLATFORM, MessengerPlatform } from './messenger-platform';
 import { TelegramPlatform } from './telegram.platform';
 
 /**
- * The Telegram SDK is loaded in index.html and creates `window.Telegram.WebApp` in any browser,
+ * The Telegram SDK creates `window.Telegram.WebApp` in any browser,
  * so a non-empty initData is what tells us we are running inside the messenger.
  */
 export function detectPlatform(win: Window = window): MessengerPlatform {

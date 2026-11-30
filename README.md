@@ -2,7 +2,7 @@
 
 A portfolio demo: a client account for a chain of beauty salons. Clients see their club status, bonus cards, bookings, treatment packages, visit history with ratings, and the referral program.
 
-[Open the browser demo ↗](https://born2feel.github.io/miniapp/) and sign in with the test number `+1 555 010-0001` to explore a sample account.
+[Open the browser demo ↗](https://born2feel.github.io/miniapp/?demo=1) to explore a sample account. Choose **Change number** to try another profile.
 
 One codebase runs in two environments:
 
@@ -84,7 +84,7 @@ export interface MessengerPlatform {
 }
 ```
 
-**Detection** (`platform.factory.ts`). The Telegram SDK is loaded in `index.html` and creates `window.Telegram.WebApp` even in a regular browser, so a non-empty `initData` is what signals the app is running inside Telegram. If it is present, `TelegramPlatform` is used; otherwise `BrowserDemoPlatform`.
+**Detection** (`platform.factory.ts`). On Telegram launches and in-app reloads, the app loads the SDK before startup. A non-empty `initData` identifies a Telegram session. The browser demo starts without the SDK. If it is present, `TelegramPlatform` is used; otherwise `BrowserDemoPlatform`.
 
 **How the adapter is used:**
 
