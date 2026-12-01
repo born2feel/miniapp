@@ -147,9 +147,10 @@ Other commands:
 npm run build      # production build into dist/beauty-club/browser
 npx ng lint        # ESLint + template accessibility rules
 
-cd server
-npm install
+npm ci --prefix server
 npm test           # validateTelegramInitData unit tests
+
+cd server
 BOT_TOKEN=<token> npm start   # demo endpoint POST /api/client/profile on :3000
 ```
 
